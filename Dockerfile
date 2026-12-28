@@ -7,7 +7,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends unzip && rm -rf
 
 WORKDIR /app
 
-COPY studymate-ai-complete.zip /tmp/project.zip
+COPY "studymate-ai-complete Updated.zip" /tmp/project.zip
 
 RUN unzip -q /tmp/project.zip -d /app && \
     APP_DIR="$(dirname "$(find /app -name package.json -print -quit)")" && \
